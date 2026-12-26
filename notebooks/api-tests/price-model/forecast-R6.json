@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-11-17T17:06:22.287944+00:00",
+  "target_already_settled_in_local_log": false,
+  "training_rounds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "target_round": 6,
+  "last_training_result_utc": "2026-11-17T17:06:20.074896+00:00",
+  "p0_thb_per_kg": 120.0,
+  "observed_thb_per_kg": {
+    "1": 107.460625,
+    "2": 107.98475409836065,
+    "3": 101.74041666666666,
+    "4": 108.5668,
+    "5": 110.28272727272727
+  },
+  "models": {
+    "linear": {
+      "b": 0.8830151209844345,
+      "m": -0.005188542039244926,
+      "prediction_index": 0.9089578311806591,
+      "prediction_thb_per_kg": 109.07493974167909,
+      "training_sse_index_squared": 0.0026378677243578865
+    },
+    "prior-round": {
+      "b": 0.9190227272727273,
+      "m": 0,
+      "prediction_index": 0.9190227272727273,
+      "prediction_thb_per_kg": 110.28272727272727,
+      "training_sse_index_squared": 0.006191695753024023
+    },
+    "mean": {
+      "b": 0.8933922050629243,
+      "m": 0,
+      "prediction_index": 0.8933922050629243,
+      "prediction_thb_per_kg": 107.20706460755092,
+      "training_sse_index_squared": 0.0029070774092880055
+    },
+    "proposed-drop": {
+      "b": 1.1,
+      "m": 0.06000000000000001,
+      "prediction_index": 0.8,
+      "prediction_thb_per_kg": 96.0,
+      "training_sse_index_squared": 0.08263787857569477
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+ "rounds": 8,
+ "teams": 56,
+ "our_kg_total": 1500,
+ "total_wanted_per_round": [
+  9480
+ ],
+ "wanted_per_round_by_type": {
+  "SPECIALTY": 1440,
+  "INSTANT": 3780,
+  "COMMERCIAL": 4260
+ },
+ "fill_by_type_per_round": {
+  "SPECIALTY": [
+   0.458,
+   0.5,
+   0.5,
+   0.542,
+   0.583,
+   0.417,
+   0.5,
+   0.375
+  ],
+  "INSTANT": [
+   0.635,
+   0.825,
+   0.841,
+   1.0,
+   0.905,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "COMMERCIAL": [
+   0.887,
+   0.915,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.944,
+   0.775
+  ]
+ },
+ "fill_overall_mean": 0.855,
+ "fill_by_buyer_mean": {
+  "1": 1.0,
+  "2": 0.0,
+  "3": 0.917,
+  "4": 0.96,
+  "5": 0.888,
+  "6": 0.974
+ },
+ "rfqs_per_round_by_buyer": {
+  "1": 2.0,
+  "2": 2.0,
+  "3": 2.0,
+  "4": 2.0,
+  "5": 1.62,
+  "6": 1.25
+ },
+ "offers_per_round_by_type": {
+  "SPECIALTY": [
+   40,
+   38,
+   31,
+   28,
+   29,
+   21,
+   23,
+   12
+  ],
+  "INSTANT": [
+   63,
+   65,
+   57,
+   68,
+   75,
+   80,
+   75,
+   73
+  ],
+  "COMMERCIAL": [
+   74,
+   80,
+   87,
+   81,
+   77,
+   70,
+   48,
+   37
+  ]
+ },
+ "offers_per_round_total": [
+  177,
+  183,
+  175,
+  177,
+  181,
+  171,
+  146,
+  122
+ ],
+ "price_spread_mean_by_type": {
+  "SPECIALTY": 0.037,
+  "INSTANT": 0.288,
+  "COMMERCIAL": 0.216
+ },
+ "share_tight_rfqs_by_type": {
+  "SPECIALTY": 0.5,
+  "INSTANT": 0.0,
+  "COMMERCIAL": 0.0
+ },
+ "avg_price_by_type_per_round": {
+  "SPECIALTY": [
+   127.5,
+   125.02,
+   122.75,
+   122.4,
+   124.21,
+   122.41,
+   118.42,
+   115.53
+  ],
+  "INSTANT": [
+   102.84,
+   106.48,
+   107.53,
+   107.19,
+   110.72,
+   104.28,
+   103.95,
+   98.91
+  ],
+  "COMMERCIAL": [
+   118.17,
+   117.92,
+   117.8,
+   120.88,
+   120.17,
+   119.25,
+   115.2,
+   114.03
+  ]
+ },
+ "our_lots_tv_estimate": {
+  "LOT-1": 125.84,
+  "LOT-2": 105.65,
+  "LOT-3": 121.6,
+  "LOT-4": 90.27
+ },
+ "our_lots_kg": {
+  "LOT-1": 540,
+  "LOT-2": 300,
+  "LOT-3": 540,
+  "LOT-4": 120
+ },
+ "our_lot_routes_seen": {
+  "LOT-1": "Specialty buyer 2 failed spec (sample screen 17, true 16); sold Commercial + Instant",
+  "LOT-2": "Commercial + Instant",
+  "LOT-3": "failed Commercial spec in P1 (true moisture > 12.5); sold Instant",
+  "LOT-4": "Instant"
+ },
+ "commercial_cutoff_brackets": {
+  "accepted_max": 1.023,
+  "outbid_min": 1.023,
+  "buyer3_above_limit": 1.045,
+  "buyer4_accepted_max": 1.061
+ },
+ "instant_our_results": "8/8 accepted at 0.867-0.92"
+}

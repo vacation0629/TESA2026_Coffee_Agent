@@ -1,0 +1,22 @@
+.env
+.venv/
+logs/
+__pycache__/
+.ipynb_checkpoints/
+~$*
+handin.zip
+.env.*
+!.env.example
+scratch/
+sim/paired/
+*.jsonl
+*.ndjson
+
+# Organizer materials & private notes (backed up in private TESA2026_Coffee_Starter_Archive)
+slides/
+คู่มือ-API.md
+notebooks/สร้าง-agent.ipynb
+notebooks/เรียกตลาดด้วย-Python.ipynb
+notebooks/ใบประเมินมูลค่า.xlsx
+presentation/doc and pic/TGR2026_Pitching_Participant_Announcement.pdf
+HANDIN_CLEANUP.md
